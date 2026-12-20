@@ -1,0 +1,34 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "math-teaching-assistant",
+  "version": "1.0.0",
+  "description": "Trợ lý gia sư Toán THCS. Tra cứu bài từ Google Drive, soạn giáo án, tạo đề và kiểm tra lời giải. Ưu tiên lớp 9 ôn thi vào 10.",
+  "keywords": [
+    "toan-9",
+    "on-thi-vao-10",
+    "giao-an",
+    "google-drive"
+  ],
+  "extensions": {
+    "com.openai": {
+      "apps": "./.app.json",
+      "interface": {
+        "displayName": "Math Teaching Assistant",
+        "shortDescription": "Trợ lý Toán 9 và ôn vào 10",
+        "longDescription": "Dành cho gia sư THCS. Đọc các tài liệu được chỉ định trên Drive, lập danh mục theo dạng toán và so sánh với danh mục cũ khi được yêu cầu. Soạn giáo án, phiếu bài tập, đề thi thử và hướng dẫn chấm bằng tiếng Việt. Có sẵn bài mẫu AM–GM cho lớp 9. Có thể dùng tài liệu đính kèm. Không tự quét nền.",
+        "category": "Education & Research",
+        "capabilities": [
+          "Interactive"
+        ],
+        "brandColor": "#1257B6",
+        "logo": "./assets/math.svg",
+        "composerIcon": "./assets/math.svg",
+        "defaultPrompt": [
+          "Dạy thử bài mẫu AM–GM lớp 9 trong 90 phút. Tách phiếu học sinh và lời giải, không dùng Hölder.",
+          "Lập danh mục bài tập từ thư mục Google Drive tôi chỉ định, kèm nguồn và trạng thái đọc.",
+          "Tạo đề tự luyện Toán 9 trong 45 phút về căn thức và hệ phương trình, có thang điểm 10."
+        ]
+      }
+    }
+  }
+}
